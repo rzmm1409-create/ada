@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlitzBlank & Grün</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+header {
+    background: #2e7d32;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+h2 {
+    color: #2e7d32;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 6px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.button:hover {
+    background: #256628;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>BlitzBlank & Grün</h1>
+<p>Ihr zuverlässiger Partner für Reinigung, Gartenpflege & Hausmeisterservice</p>
+<a href="#kontakt" class="button">Jetzt Kontakt aufnehmen</a>
+</header>
+
+<section>
+<h2>Über uns</h2>
+<p>Wir bieten professionelle Dienstleistungen rund um Haus, Garten und Grundstück.
+Zuverlässigkeit, Qualität und Kundenzufriedenheit stehen bei uns an erster Stelle.</p>
+</section>
+
+<section>
+<h2>Unsere Leistungen</h2>
+<div class="services">
+<div class="card">
+<h3>Gebäudereinigung</h3>
+<p>Gründliche Reinigung von Wohnungen, Häusern und Gewerbeobjekten.</p>
+</div>
+<div class="card">
+<h3>Gartenpflege</h3>
+<p>Rasenmähen, Heckenschnitt, Unkrautentfernung und Pflegearbeiten.</p>
+</div>
+<div class="card">
+<h3>Winterdienst</h3>
+<p>Schnee- und Eisbeseitigung für sichere Wege und Zufahrten.</p>
+</div>
+<div class="card">
+<h3>Hausmeisterservice</h3>
+<p>Regelmäßige Betreuung und Instandhaltung Ihrer Immobilie.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Bewertungen</h2>
+<p>⭐⭐⭐⭐⭐ „Sehr zuverlässig und gründlich. Absolut empfehlenswert!“</p>
+<p>⭐⭐⭐⭐⭐ „Top Arbeit im Garten – schnell und professionell.“</p>
+</section>
+
+<section id="kontakt">
+<h2>Kontakt</h2>
+<p>📞 Telefon: 0123 456789</p>
+<p>📧 E-Mail: info@blitzblank-gruen.de</p>
+<p>Oder schreiben Sie uns direkt eine Nachricht.</p>
+<a href="mailto:info@blitzblank-gruen.de" class="button">E-Mail senden</a>
+</section>
+
+<section>
+<h2>Impressum</h2>
+<p>BlitzBlank & Grün<br>
+Straße 1<br>
+12345 Musterstadt<br>
+Deutschland</p>
+</section>
+
+<section>
+<h2>Datenschutz</h2>
+<p>Wir behandeln Ihre personenbezogenen Daten vertraulich und entsprechend der gesetzlichen Datenschutzvorschriften.</p>
+</section>
+
+<footer>
+<p>© 2026 BlitzBlank & Grün – Alle Rechte vorbehalten</p>
+</footer>
+
+</body>
+</html>
